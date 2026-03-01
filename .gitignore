@@ -1,0 +1,52 @@
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.log
+NUL
+AUX
+COM1
+COM2
+
+# Laravel / PHP
+/vendor
+node_modules
+.env
+.env.local
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+storage/*.key
+/.idea
+/.vscode
+.DS_Store
+
+# Cache
+*.cache
+storage/logs/*
+!storage/logs/.gitkeep
+storage/framework/cache/*
+!storage/framework/cache/.gitkeep
+storage/framework/sessions/*
+!storage/framework/sessions/.gitkeep
+storage/framework/views/*
+!storage/framework/views/.gitkeep
+
+# Modules cache
+Admin Panel/bootstrap/cache/*
+Admin Panel/storage/logs/*
+Admin Panel/storage/framework/cache/*
+Admin Panel/storage/framework/sessions/*
+Admin Panel/storage/framework/views/*
+
+# Database dumps (you don't need to commit these)
+*.sql
+
+# IDE
+.project
+.classpath
+.settings/
+.idea/
+.vscode/
